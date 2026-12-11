@@ -1,4 +1,4 @@
-# StudyStream
+# *StudyStream*
 
 **The smartest way to turn watch-time into study-time.**
 
@@ -86,7 +86,7 @@ FFmpeg and yt-dlp support media extraction and preparation for speech recognitio
 <table>
 <tr>
 <td width="45%" valign="top">
-<img src="images/1.webp" width="100%" alt="Transcript Generation">
+<img src="images/transcription.png" width="100%" alt="Transcript Generation">
 </td>
 <td width="55%" valign="top">
 <h3>Automated Speech Recognition</h3>
