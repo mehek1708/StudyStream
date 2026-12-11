@@ -262,7 +262,7 @@ export async function POST(request: NextRequest) {
       whisperFormData.append("file", uploadedFile);
 
       const whisperResponse = await fetch(
-        "https://studystream-whisper-service.onrender.com/transcribe",
+        "http://127.0.0.1:5001/transcribe",
         {
           method: "POST",
           body: whisperFormData,
@@ -355,7 +355,7 @@ export async function POST(request: NextRequest) {
       );
 
       const fallbackResponse = await fetch(
-        "https://studystream-whisper-service.onrender.com/transcribe",
+        "http://127.0.0.1:5001/transcribe",
         {
           method: "POST",
           headers: {
