@@ -124,7 +124,10 @@ async function generateWithGemma(
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        model: "google/gemma-3-27b-it",
+        model: "nvidia/nemotron-3.5-lightning-30b-a3b",
+chat_template_kwargs: {
+  enable_thinking: false,
+},
         messages: [{ role: "user", content: prompt }],
         max_tokens: maxTokens,
         temperature: 0.2,
