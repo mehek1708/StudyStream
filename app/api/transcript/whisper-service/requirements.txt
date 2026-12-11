@@ -1,9 +1,10 @@
 flask
 flask-cors
 python-dotenv
-grpcio==1.67.1
-grpcio-tools==1.67.1
-protobuf==5.29.6
+grpcio==1.86.0
+grpcio-tools==1.81.2
+protobuf==6.33.6
+nvidia-riva-client==2.29.0
 websockets==15.0.1
 setuptools==78.1.1
 yt-dlp
